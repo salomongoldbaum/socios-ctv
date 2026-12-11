@@ -32,7 +32,7 @@ Google permite unos 100 correos al día desde una cuenta Gmail normal. Como cada
 3. Abra la app desde el nuevo ícono **Socios CTV**.
 
 **Tablet Samsung**
-1. Abra **Chrome** y entre a la dirección de la app.
+1. Abra **Chrome** y entre a **https://salomongoldbaum.github.io/socios-ctv/**.
 2. Toque el menú **⋮** y elija **Instalar app** (o **Agregar a pantalla de inicio**).
 3. Abra la app desde el nuevo ícono.
 
