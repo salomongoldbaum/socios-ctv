@@ -27,7 +27,7 @@ Google permite unos 100 correos al día desde una cuenta Gmail normal. Como cada
 ## 2. Instalar la app en la tablet
 
 **iPad**
-1. Abra **Safari** y entre a la dirección de la app (se la envío aparte).
+1. Abra **Safari** y entre a **https://salomongoldbaum.github.io/socios-ctv/**.
 2. Toque el botón **Compartir** (el cuadrado con la flecha hacia arriba) y elija **Agregar a pantalla de inicio**, y luego **Agregar**.
 3. Abra la app desde el nuevo ícono **Socios CTV**.
 
